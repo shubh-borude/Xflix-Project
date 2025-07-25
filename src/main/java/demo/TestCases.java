@@ -180,7 +180,7 @@ public class TestCases {
         String likeCountBefore = beforelikeClick.getText();
         beforelikeClick.click();
 
-        String currentURL = driver.getCurrentUrl();``
+        String currentURL = driver.getCurrentUrl();
         driver.switchTo().newWindow(WindowType.TAB);
         
         Set<String> windowHandles = driver.getWindowHandles();
